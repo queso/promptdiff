@@ -1,5 +1,26 @@
 # Changelog
 
+## [1.3.0](https://github.com/queso/promptdiff/compare/v1.2.0...v1.3.0) (2026-12-02)
+
+
+### Features
+
+* "no artifact" is its own grade outcome; a command grader signals it by exiting 77, and pass rates count graded runs only ([#45](https://github.com/queso/promptdiff/issues/45)) ([52236f9](https://github.com/queso/promptdiff/commit/52236f9f3c79c3376bd221679fc91f89edd7d494))
+* allow an empty baseline skill list ([#44](https://github.com/queso/promptdiff/issues/44)) ([da97f84](https://github.com/queso/promptdiff/commit/da97f84ce1ce6e00b05102f81dd72a92b140e840))
+* grader file format with test-style assertions and a `promptdiff grade` subcommand ([#45](https://github.com/queso/promptdiff/issues/45)) ([52236f9](https://github.com/queso/promptdiff/commit/52236f9f3c79c3376bd221679fc91f89edd7d494))
+
+
+### Fixes
+
+* accept "tools": "" in scenario files like --tools "" ([#49](https://github.com/queso/promptdiff/issues/49)) ([bb82dab](https://github.com/queso/promptdiff/commit/bb82dab3fed16f7d5cd7d32c6ce71567b93def03)), closes [#37](https://github.com/queso/promptdiff/issues/37)
+* compare on a baseline-only scenario points at `promptdiff measure` ([#45](https://github.com/queso/promptdiff/issues/45)) ([52236f9](https://github.com/queso/promptdiff/commit/52236f9f3c79c3376bd221679fc91f89edd7d494))
+* regression on artifact rate; grader files that print while loading ([#47](https://github.com/queso/promptdiff/issues/47)) ([a5d0454](https://github.com/queso/promptdiff/commit/a5d045420a03b330b54e4ec2e6f3577089708abd))
+
+
+### Documentation
+
+* capture example 07 measure output and cost ([#48](https://github.com/queso/promptdiff/issues/48)) ([b76de58](https://github.com/queso/promptdiff/commit/b76de58416e89fd5ee6b9e91e0238a268038ecc4))
+
 ## [1.2.0](https://github.com/queso/promptdiff/compare/v1.1.0...v1.2.0) (2026-09-18)
 
 
