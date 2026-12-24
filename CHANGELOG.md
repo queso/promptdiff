@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/queso/promptdiff/compare/v1.3.0...v1.3.1) (2026-12-24)
+
+
+### Documentation
+
+* add auto-merge rules ([#51](https://github.com/queso/promptdiff/issues/51)) ([0161f2f](https://github.com/queso/promptdiff/commit/0161f2f70de1bb0c97b521de6e159f61b75818ef))
+
 ## [1.3.0](https://github.com/queso/promptdiff/compare/v1.2.0...v1.3.0) (2026-12-02)
 
 
